@@ -1,0 +1,381 @@
+{
+  "gameVersion": "3.8",
+  "characters": [
+    {
+      "id": "aemeath",
+      "name": "爱弥斯",
+      "en": "Aemeath",
+      "element": "热熔",
+      "rarity": 5,
+      "avatar": "assets/avatars/aemeath.png"
+    },
+    {
+      "id": "augusta",
+      "name": "奥古斯塔",
+      "en": "Augusta",
+      "element": "导电",
+      "rarity": 5,
+      "avatar": "assets/avatars/augusta.png"
+    },
+    {
+      "id": "baizhi",
+      "name": "白芷",
+      "en": "Baizhi",
+      "element": "冷凝",
+      "rarity": 4,
+      "avatar": "assets/avatars/baizhi.png"
+    },
+    {
+      "id": "buling",
+      "name": "卜灵",
+      "en": "Buling",
+      "element": "导电",
+      "rarity": 4,
+      "avatar": "assets/avatars/buling.png"
+    },
+    {
+      "id": "camellya",
+      "name": "椿",
+      "en": "Camellya",
+      "element": "湮灭",
+      "rarity": 5,
+      "avatar": "assets/avatars/camellya.png"
+    },
+    {
+      "id": "cantarella",
+      "name": "坎特蕾拉",
+      "en": "Cantarella",
+      "element": "湮灭",
+      "rarity": 5,
+      "avatar": "assets/avatars/cantarella.png"
+    },
+    {
+      "id": "carlotta",
+      "name": "珂莱塔",
+      "en": "Carlotta",
+      "element": "冷凝",
+      "rarity": 5,
+      "avatar": "assets/avatars/carlotta.png"
+    },
+    {
+      "id": "cartethyia",
+      "name": "卡提希娅",
+      "en": "Cartethyia",
+      "element": "气动",
+      "rarity": 5,
+      "avatar": "assets/avatars/cartethyia.png"
+    },
+    {
+      "id": "changli",
+      "name": "长离",
+      "en": "Changli",
+      "element": "热熔",
+      "rarity": 5,
+      "avatar": "assets/avatars/changli.png"
+    },
+    {
+      "id": "chisa",
+      "name": "千咲",
+      "en": "Chisa",
+      "element": "湮灭",
+      "rarity": 5,
+      "avatar": "assets/avatars/chisa.png"
+    },
+    {
+      "id": "chixia",
+      "name": "炽霞",
+      "en": "Chixia",
+      "element": "热熔",
+      "rarity": 4,
+      "avatar": "assets/avatars/chixia.png"
+    },
+    {
+      "id": "ciaccona",
+      "name": "夏空",
+      "en": "Ciaccona",
+      "element": "气动",
+      "rarity": 5,
+      "avatar": "assets/avatars/ciaccona.png"
+    },
+    {
+      "id": "danjin",
+      "name": "丹瑾",
+      "en": "Danjin",
+      "element": "湮灭",
+      "rarity": 4,
+      "avatar": "assets/avatars/danjin.png"
+    },
+    {
+      "id": "denia",
+      "name": "达妮娅",
+      "en": "Denia",
+      "element": "热熔",
+      "rarity": 5,
+      "avatar": "assets/avatars/denia.png"
+    },
+    {
+      "id": "encore",
+      "name": "安可",
+      "en": "Encore",
+      "element": "热熔",
+      "rarity": 5,
+      "avatar": "assets/avatars/encore.png"
+    },
+    {
+      "id": "galbrena",
+      "name": "嘉贝莉娜",
+      "en": "Galbrena",
+      "element": "热熔",
+      "rarity": 5,
+      "avatar": "assets/avatars/galbrena.png"
+    },
+    {
+      "id": "hiyuki",
+      "name": "绯雪",
+      "en": "Hiyuki",
+      "element": "冷凝",
+      "rarity": 5,
+      "avatar": "assets/avatars/hiyuki.png"
+    },
+    {
+      "id": "hsin",
+      "name": "心",
+      "en": "Hsin",
+      "element": "导电",
+      "rarity": 5,
+      "avatar": "assets/avatars/hsin.png"
+    },
+    {
+      "id": "iuno",
+      "name": "尤诺",
+      "en": "Iuno",
+      "element": "气动",
+      "rarity": 5,
+      "avatar": "assets/avatars/iuno.png"
+    },
+    {
+      "id": "jianxin",
+      "name": "鉴心",
+      "en": "Jianxin",
+      "element": "气动",
+      "rarity": 5,
+      "avatar": "assets/avatars/jianxin.png"
+    },
+    {
+      "id": "jinhsi",
+      "name": "今汐",
+      "en": "Jinhsi",
+      "element": "衍射",
+      "rarity": 5,
+      "avatar": "assets/avatars/jinhsi.png"
+    },
+    {
+      "id": "lily",
+      "name": "莉莉",
+      "en": "Lily",
+      "element": "衍射",
+      "rarity": 5,
+      "avatar": "assets/avatars/lily.png"
+    },
+    {
+      "id": "lucilla",
+      "name": "洛瑟菈",
+      "en": "Lucilla",
+      "element": "冷凝",
+      "rarity": 5,
+      "avatar": "assets/avatars/lucilla.png"
+    },
+    {
+      "id": "lucy",
+      "name": "露西",
+      "en": "Lucy",
+      "element": "衍射",
+      "rarity": 5,
+      "avatar": "assets/avatars/lucy.png"
+    },
+    {
+      "id": "lumi",
+      "name": "灯灯",
+      "en": "Lumi",
+      "element": "导电",
+      "rarity": 4,
+      "avatar": "assets/avatars/lumi.png"
+    },
+    {
+      "id": "lupa",
+      "name": "露帕",
+      "en": "Lupa",
+      "element": "热熔",
+      "rarity": 5,
+      "avatar": "assets/avatars/lupa.png"
+    },
+    {
+      "id": "lynae",
+      "name": "琳奈",
+      "en": "Lynae",
+      "element": "衍射",
+      "rarity": 5,
+      "avatar": "assets/avatars/lynae.png"
+    },
+    {
+      "id": "mornye",
+      "name": "莫宁",
+      "en": "Mornye",
+      "element": "热熔",
+      "rarity": 5,
+      "avatar": "assets/avatars/mornye.png"
+    },
+    {
+      "id": "phoebe",
+      "name": "菲比",
+      "en": "Phoebe",
+      "element": "衍射",
+      "rarity": 5,
+      "avatar": "assets/avatars/phoebe.png"
+    },
+    {
+      "id": "phrolova",
+      "name": "弗洛洛",
+      "en": "Phrolova",
+      "element": "湮灭",
+      "rarity": 5,
+      "avatar": "assets/avatars/phrolova.png"
+    },
+    {
+      "id": "qingxiao",
+      "name": "清宵",
+      "en": "Qingxiao",
+      "element": "气动",
+      "rarity": 5,
+      "avatar": "assets/avatars/qingxiao.png"
+    },
+    {
+      "id": "rebecca",
+      "name": "丽贝卡",
+      "en": "Rebecca",
+      "element": "导电",
+      "rarity": 5,
+      "avatar": "assets/avatars/rebecca.png"
+    },
+    {
+      "id": "roccia",
+      "name": "洛可可",
+      "en": "Roccia",
+      "element": "湮灭",
+      "rarity": 5,
+      "avatar": "assets/avatars/roccia.png"
+    },
+    {
+      "id": "rover-female",
+      "name": "漂泊者（女）",
+      "en": "Female Rover",
+      "element": "多属性",
+      "rarity": 5,
+      "avatar": "assets/avatars/rover-female.png"
+    },
+    {
+      "id": "sanhua",
+      "name": "散华",
+      "en": "Sanhua",
+      "element": "冷凝",
+      "rarity": 4,
+      "avatar": "assets/avatars/sanhua.png"
+    },
+    {
+      "id": "shorekeeper",
+      "name": "守岸人",
+      "en": "Shorekeeper",
+      "element": "衍射",
+      "rarity": 5,
+      "avatar": "assets/avatars/shorekeeper.png"
+    },
+    {
+      "id": "sigrika",
+      "name": "西格莉卡",
+      "en": "Sigrika",
+      "element": "气动",
+      "rarity": 5,
+      "avatar": "assets/avatars/sigrika.png"
+    },
+    {
+      "id": "suisui",
+      "name": "穗穗",
+      "en": "Suisui",
+      "element": "冷凝",
+      "rarity": 5,
+      "avatar": "assets/avatars/suisui.png"
+    },
+    {
+      "id": "suoming",
+      "name": "锁暝",
+      "en": "Suoming",
+      "element": "导电",
+      "rarity": 5,
+      "avatar": "assets/avatars/suoming.png"
+    },
+    {
+      "id": "taoqi",
+      "name": "桃祈",
+      "en": "Taoqi",
+      "element": "湮灭",
+      "rarity": 4,
+      "avatar": "assets/avatars/taoqi.png"
+    },
+    {
+      "id": "verina",
+      "name": "维里奈",
+      "en": "Verina",
+      "element": "衍射",
+      "rarity": 5,
+      "avatar": "assets/avatars/verina.png"
+    },
+    {
+      "id": "yangyang",
+      "name": "秧秧",
+      "en": "Yangyang",
+      "element": "气动",
+      "rarity": 4,
+      "avatar": "assets/avatars/yangyang.png"
+    },
+    {
+      "id": "yangyang-xuanling",
+      "name": "秧秧·玄翎",
+      "en": "Yangyang: Xuanling",
+      "element": "湮灭",
+      "rarity": 5,
+      "avatar": "assets/avatars/yangyang-xuanling.png"
+    },
+    {
+      "id": "yinlin",
+      "name": "吟霖",
+      "en": "Yinlin",
+      "element": "导电",
+      "rarity": 5,
+      "avatar": "assets/avatars/yinlin.png"
+    },
+    {
+      "id": "youhu",
+      "name": "釉瑚",
+      "en": "Youhu",
+      "element": "冷凝",
+      "rarity": 4,
+      "avatar": "assets/avatars/youhu.png"
+    },
+    {
+      "id": "zani",
+      "name": "赞妮",
+      "en": "Zani",
+      "element": "衍射",
+      "rarity": 5,
+      "avatar": "assets/avatars/zani.png"
+    },
+    {
+      "id": "zhezhi",
+      "name": "折枝",
+      "en": "Zhezhi",
+      "element": "冷凝",
+      "rarity": 5,
+      "avatar": "assets/avatars/zhezhi.png"
+    }
+  ]
+}

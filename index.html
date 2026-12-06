@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>鸣潮喜好分层</title>
+    <meta
+      name="description"
+      content="鸣潮女性共鸣者喜好分层。把角色拖进老婆、非常喜欢、喜欢、有感觉、无感，并导出图片。"
+    />
+    <link rel="icon" href="assets/favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="wrap">
+      <div id="chart">
+        <div class="chart-top">
+          <div>
+            <h1>鸣潮喜好分层</h1>
+            <p class="sub">女性共鸣者 · 截至 3.8 版本</p>
+          </div>
+          <div class="actions no-export">
+            <button type="button" id="reset">重置</button>
+            <button type="button" id="export">导出图片</button>
+          </div>
+        </div>
+        <p id="hint" class="hint no-export">
+          拖拽卡片调整层级。触屏可先点选角色，再点目标分层；点「角色池」可放回。
+        </p>
+        <p id="status" class="status no-export" role="status"></p>
+
+        <div class="tiers" id="tiers">
+          <section class="tier" data-tier="wife">
+            <div class="tier-label" data-zone="wife">
+              <span class="tier-name">老婆</span>
+              <span class="tier-count" data-count="wife">0</span>
+            </div>
+            <div class="drop" id="zone-wife" data-zone="wife"></div>
+          </section>
+          <section class="tier" data-tier="love">
+            <div class="tier-label" data-zone="love">
+              <span class="tier-name">非常喜欢</span>
+              <span class="tier-count" data-count="love">0</span>
+            </div>
+            <div class="drop" id="zone-love" data-zone="love"></div>
+          </section>
+          <section class="tier" data-tier="like">
+            <div class="tier-label" data-zone="like">
+              <span class="tier-name">喜欢</span>
+              <span class="tier-count" data-count="like">0</span>
+            </div>
+            <div class="drop" id="zone-like" data-zone="like"></div>
+          </section>
+          <section class="tier" data-tier="feel">
+            <div class="tier-label" data-zone="feel">
+              <span class="tier-name">有感觉</span>
+              <span class="tier-count" data-count="feel">0</span>
+            </div>
+            <div class="drop" id="zone-feel" data-zone="feel"></div>
+          </section>
+          <section class="tier" data-tier="none">
+            <div class="tier-label" data-zone="none">
+              <span class="tier-name">无感</span>
+              <span class="tier-count" data-count="none">0</span>
+            </div>
+            <div class="drop" id="zone-none" data-zone="none"></div>
+          </section>
+        </div>
+      </div>
+
+      <section class="pool-section" aria-labelledby="pool-heading">
+        <div class="pool-head">
+          <h2 id="pool-heading" data-zone="pool">角色池 <span id="pool-count">0</span></h2>
+          <input id="search" type="search" placeholder="搜索名字" autocomplete="off" />
+        </div>
+        <div class="pool" id="pool" data-zone="pool"></div>
+        <p id="no-match" class="no-match" hidden>没有找到这个角色</p>
+        <p id="loading" class="loading">正在加载角色…</p>
+      </section>
+
+      <footer>
+        <p>
+          粉丝向非官方工具，与库洛游戏无关。角色头像与名称版权归库洛游戏（Kuro Games）所有。
+          露西、丽贝卡为《赛博朋克：边缘行者》联动角色。
+        </p>
+      </footer>
+    </div>
+
+    <script src="vendor/sortable.min.js"></script>
+    <script src="vendor/html-to-image.js"></script>
+    <script src="app.js"></script>
+  </body>
+</html>
